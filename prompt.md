@@ -132,6 +132,12 @@
 
 ## 17　同位低头动作衔接硬切变装
 
+<a name="effect-01-126"></a>
+
+**上游参考 · 视频封面**　手机变装转场（隐藏硬切）　[ 打开视频 ↗ ](https://video.twimg.com/amplify_video/2117459154411622400/vid/avc1/720x1280/yXTrUE4UDtC2k8Bt.mp4?tag=29)
+
+<a href="https://video.twimg.com/amplify_video/2117459154411622400/vid/avc1/720x1280/yXTrUE4UDtC2k8Bt.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2117459154411622400/img/zVlxHcDSKwl_LTH-.jpg" width="420" alt="手机变装转场（隐藏硬切）"></a>
+
 ```text
 八秒竖屏静音写实视频，固定平视中景。成年女性始终居中：前四秒在白光书房穿白衬衫缓慢低头。第四秒整硬切至暖光走廊，保持同角度低头并换穿酒红西装缓缓抬头。切点无闪白无渐变溶解，五官一致无配乐。
 ```
@@ -139,6 +145,12 @@
 整合版 · [上游原词](https://github.com/apimodels/muse-video-prompts/blob/50529619391dc575fecd7ea5e4263ee179c703dc/prompts/transitions/MV127.md) · [参考视频](https://video.twimg.com/amplify_video/2117459154411622400/vid/avc1/720x1280/yXTrUE4UDtC2k8Bt.mp4?tag=29)
 
 ## 18　雨夜原片局部替换涂蜡风衣
+
+<a name="effect-06-004"></a>
+
+**上游参考 · 视频封面**　雨中只替换一件外套　[ 打开视频 ↗ ](https://research.meta.ai/media/visual-check-k8r4/s-bus/v1)
+
+<a href="https://research.meta.ai/media/visual-check-k8r4/s-bus/v1"><img src="https://raw.githubusercontent.com/freebeatfit/awesome-muse-video-2-prompts/79964714522514837f807159050a3ca8a54192cb/previews/meta-night-bus.jpg" width="420" alt="雨中只替换一件外套"></a>
 
 ```text
 八秒雨夜视频局部编辑，不续写，保留原片中景机位与原声。天桥路灯下，仅将原片成年男性外套换为参考图墨绿涂蜡风衣。前四秒直行至后四秒侧转均对齐原动作，风衣正背面剪裁连贯，雨珠沿衣面滑落反光，面容与内搭不变。
@@ -148,6 +160,12 @@
 
 ## 19　灰模预演转成年武者竹林跃落
 
+<a name="effect-06-006"></a>
+
+**上游参考 · 视频封面**　从三维预演到实景动作　[ 打开视频 ↗ ](https://research.meta.ai/media/visual-check-k8r4/c40/v1)
+
+<a href="https://research.meta.ai/media/visual-check-k8r4/c40/v1"><img src="https://raw.githubusercontent.com/freebeatfit/awesome-muse-video-2-prompts/79964714522514837f807159050a3ca8a54192cb/previews/meta-cliff-dive.jpg" width="420" alt="从三维预演到实景动作"></a>
+
 ```text
 全景，清晨林间丁达尔斜射光。以参考视频粗模动作为唯一骨骼约束，替换为青衣成年男子：前两秒踏上青石蓄力起跳，中间三秒腾空越过溪流，末两秒稳落竹筏激起水花。侧面低机位平移跟拍，严格锁定原运镜轨迹，禁止人物变形与多余剪切。
 ```
@@ -155,6 +173,12 @@
 整合版 · [上游原词](https://github.com/freebeatfit/awesome-muse-video-2-prompts/blob/79964714522514837f807159050a3ca8a54192cb/data/prompts.json#L119) · [参考视频](https://research.meta.ai/media/visual-check-k8r4/c40/v1)
 
 ## 20　分镜图转黏土刺猬搬运松果
+
+<a name="effect-06-010"></a>
+
+**上游参考 · 视频封面**　六格分镜转黏土动画　[ 打开视频 ↗ ](https://research.meta.ai/media/visual-check-k8r4/c30-clay/v1)
+
+<a href="https://research.meta.ai/media/visual-check-k8r4/c30-clay/v1"><img src="https://raw.githubusercontent.com/freebeatfit/awesome-muse-video-2-prompts/79964714522514837f807159050a3ca8a54192cb/previews/meta-storyboard-claymation.jpg" width="420" alt="六格分镜转黏土动画"></a>
 
 ```text
 中景，暖黄台灯侧柔光。按参考四格分镜顺序生成黏土定格动画，保留泥塑指纹：前三秒小刺猬探出树洞，四至六秒推滚松果上木桥，七至九秒合力顶开碎石，末三秒抱果入洞。正面微俯固定机位按格切镜，保持低帧率抽帧感与体积恒定。
@@ -164,6 +188,12 @@
 
 ## 21　首尾帧锁定露台跨季延时
 
+<a name="effect-06-011"></a>
+
+**上游参考 · 视频封面**　花园季节变化　[ 打开视频 ↗ ](https://research.meta.ai/media/visual-check-k8r4/c30-plot/v1)
+
+<a href="https://research.meta.ai/media/visual-check-k8r4/c30-plot/v1"><img src="https://raw.githubusercontent.com/freebeatfit/awesome-muse-video-2-prompts/79964714522514837f807159050a3ca8a54192cb/previews/meta-garden-timelapse.jpg" width="420" alt="花园季节变化"></a>
+
 ```text
 远景，昼夜交替自然光转春日暖阳。锁定图一深秋露台为首帧、图二初春繁花为尾帧：前八秒二楼窗内固定机位延时，落雪消融、藤蔓抽芽，木梯始终保留在原位。末两秒降至常速，嫩叶微晃。机位绝对静止，禁止墙体透视变形。
 ```
@@ -171,6 +201,12 @@
 整合版 · [上游原词](https://github.com/freebeatfit/awesome-muse-video-2-prompts/blob/79964714522514837f807159050a3ca8a54192cb/data/prompts.json#L209) · [参考视频](https://research.meta.ai/media/visual-check-k8r4/c30-plot/v1)
 
 ## 22　双分屏剖面对比蒸笼与砂锅
+
+<a name="effect-06-014"></a>
+
+**上游参考 · 视频封面**　两种咖啡器具的剖面　[ 打开视频 ↗ ](https://raw.githubusercontent.com/meta-models/meta-model-cookbook/main/09_muse_image_video/02_stage_by_stage_explainer/assets/moka_vs_siphon.mp4)
+
+<a href="https://raw.githubusercontent.com/meta-models/meta-model-cookbook/main/09_muse_image_video/02_stage_by_stage_explainer/assets/moka_vs_siphon.mp4"><img src="https://raw.githubusercontent.com/freebeatfit/awesome-muse-video-2-prompts/79964714522514837f807159050a3ca8a54192cb/previews/meta-moka-vs-siphon.jpg" width="420" alt="两种咖啡器具的剖面"></a>
 
 ```text
 近景剖面，纯白背景均匀柔光。十二秒左右分屏无声动画，按三张阶段图依次演进：左屏竹笼与右屏砂锅同步加热，前四秒底水沸腾起泡，五至八秒左屏蒸汽穿孔直上、右屏热流沿壁回旋，末四秒食材熟化上色。正面平视固定机位，禁止出现文字与器壁闪烁。
@@ -180,6 +216,12 @@
 
 ## 23　双图绑定书店长廊后退跟拍
 
+<a name="effect-06-019"></a>
+
+**上游参考 · 视频封面**　蓝调温室人像　[ 打开视频 ↗ ](https://v3b.fal.media/files/b/0ab694e9/7DdxfaCnzMTCLEfdneP-A_QgJTDtAp.mp4)
+
+<a href="https://v3b.fal.media/files/b/0ab694e9/7DdxfaCnzMTCLEfdneP-A_QgJTDtAp.mp4"><img src="https://raw.githubusercontent.com/freebeatfit/awesome-muse-video-2-prompts/79964714522514837f807159050a3ca8a54192cb/previews/fal-greenhouse-walk.jpg" width="420" alt="蓝调温室人像"></a>
+
 ```text
 七分身中景，黄昏天光混搭室内暖壁灯。用图一锁定成年男子面容与灰呢风衣，用图二锁定旧书店木长廊：前两秒他自深处稳步走来，三至六秒匀速前行并轻扶眼镜，伴木地板脚步声。正面机位同速后退跟拍框住大腿以上，保持五官与书架透视稳定。
 ```
@@ -187,6 +229,12 @@
 整合版 · [上游原词](https://github.com/freebeatfit/awesome-muse-video-2-prompts/blob/79964714522514837f807159050a3ca8a54192cb/data/prompts.json#L353) · [参考视频](https://v3b.fal.media/files/b/0ab694e9/7DdxfaCnzMTCLEfdneP-A_QgJTDtAp.mp4)
 
 ## 24　单图锁角色原地转身动作表
+
+<a name="effect-10-096"></a>
+
+**上游参考 · 动态预览**　单角色六组循环动作　[ 打开视频 ↗ ](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134472889332089044-video.mp4)
+
+<a href="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134472889332089044-video.mp4"><img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134472889332089044-preview.webp" width="420" alt="单角色六组循环动作"></a>
 
 ```text
 全身景，浅灰影棚均匀柔光。单参考图锁定成年男皮匠络腮胡、皮围裙与卷袖衬衫：前六秒双臂下垂，小步原地匀速旋转三百六十度展示正侧背。七至九秒微倾挑眉显露好奇。末三秒站定微笑回正。正面平视固定机位，保持头身比与围裙绑带结构恒定。
@@ -196,6 +244,12 @@
 
 ## 25　书本遮镜无缝换装实拍镜头
 
+<a name="effect-10-126"></a>
+
+**上游参考 · 动态预览**　手掌遮挡换装　[ 打开视频 ↗ ](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-495364.mp4)
+
+<a href="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-495364.mp4"><img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-495364.webp" width="420" alt="手掌遮挡换装"></a>
+
 ```text
 竖屏九秒保持单镜头观感，固定平视中景，午后书房柔和窗光。成年男子穿灰毛衣对镜微笑，第三秒举起硬壳书完全遮住镜头，第四秒移开书已换成深蓝挺括风衣并整理衣领。只在完全遮挡时隐藏一次切换，不变速，保持五官骨相、风衣织物质感与背景书架光影稳定一致。
 ```
@@ -203,6 +257,12 @@
 整合版 · [上游原词](https://github.com/mofa-si/awesome-muse-video-2-videos/blob/eeebd54a2adc916d9917c69928726f57346d653b/data/collection.json#L2589) · [参考视频](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-495364.mp4)
 
 ## 26　挥杆击球冲镜硬切跨界滑翔
+
+<a name="effect-11-007"></a>
+
+**上游参考 · 视频封面**　发球切入太空　[ 打开视频 ↗ ](https://img.muse2video.ai/s_284i31521w2h3f/feed-16-tennis-serve-astronaut.f8d91bd10a.mp4)
+
+<a href="https://img.muse2video.ai/s_284i31521w2h3f/feed-16-tennis-serve-astronaut.f8d91bd10a.mp4"><img src="https://raw.githubusercontent.com/Muse2Video/awesome-muse-video-2/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/images/center-court-serve.jpg" width="420" alt="发球切入太空"></a>
 
 ```text
 横屏六秒匹配剪辑。首镜头晴日顺光，低机位中景，成年男子穿深蓝球衣在草坪挥杆，白球高速直冲填满画面。第三秒硬切深空硬光近景，同一颗白球沿同向在灰白月壤上方掠过探测车。固定机位无字幕，确保球体纹理与飞行速度前后严密一致。
@@ -212,6 +272,12 @@
 
 ## 27　陶盘遮满镜头做隐藏硬切
 
+<a name="effect-16-005"></a>
+
+**上游参考 · 动态预览**　灯一遮，夜班开始　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/wipe.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/wipe.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/previews/wipe.gif" width="324" alt="灯一遮，夜班开始"></a>
+
 ```text
 竖屏十二秒视频，固定中近景。前五秒白昼侧光下，三十四岁成年男陶艺师举大陶盘贴近镜头。第六秒盘底遮满画面做一次隐藏硬切。后六秒陶盘移开变为夜间暖灯，他拨动壁灯开关，仅留摩擦与开关声，画面稳定无闪烁无字幕。
 ```
@@ -219,6 +285,12 @@
 整合版 · [上游原词](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/cases/wipe.md) · [参考视频](https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/clips/wipe.mp4)
 
 ## 28　球遮窗光
+
+<a name="effect-16-006"></a>
+
+**上游参考 · 连续帧**　一杆打出日食　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/eclipse.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/eclipse.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/eclipse-1.jpg" width="224" alt="一杆打出日食 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/eclipse.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/eclipse-2.jpg" width="224" alt="一杆打出日食 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/eclipse.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/eclipse-3.jpg" width="224" alt="一杆打出日食 · 3"></a>
 
 ```text
 横屏 7 秒，低机位对准桌上的一盏小台灯。前 3 秒一只红球沿桌面从右滚入，第 4 秒从镜头与灯泡的连线上经过，短暂挡住亮点。后 3 秒球继续滚动，亮点重新出现。锁定曝光和球的直径，镜头保持静止。
@@ -228,6 +300,12 @@
 
 ## 29　回正站稳
 
+<a name="effect-16-010"></a>
+
+**上游参考 · 连续帧**　天秤座的第二件盔甲　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/armor.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/armor.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/armor-1.jpg" width="224" alt="天秤座的第二件盔甲 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/armor.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/armor-2.jpg" width="224" alt="天秤座的第二件盔甲 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/armor.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/armor-3.jpg" width="224" alt="天秤座的第二件盔甲 · 3"></a>
+
 ```text
 6 秒，镜头从略微倾斜的中景开始，成年技师在工具架前扣上腰带。前 4 秒保持斜构图，最后 2 秒扣环合拢时相机缓慢滚转回水平。工具位置和服装颜色不变，画面只做旋转。
 ```
@@ -235,6 +313,12 @@
 整合版 · [上游原词](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/cases/armor.md) · [参考视频](https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/clips/armor.mp4)
 
 ## 30　碗山同弧
+
+<a name="effect-16-019"></a>
+
+**上游参考 · 连续帧**　云吞里的云　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/wonton.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/wonton.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/wonton-1.jpg" width="224" alt="云吞里的云 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/wonton.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/wonton-2.jpg" width="224" alt="云吞里的云 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/wonton.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/wonton-3.jpg" width="224" alt="云吞里的云 · 3"></a>
 
 ```text
 特写低机位贴近陶碗边缘，0-3秒镜头沿碗口弧线右移，3秒无缝接成远山山脊同弧度全景，3-7秒云影掠过山坡。弧线方向、光线色温和画面水平线保持稳定，无跳切感。
@@ -244,6 +328,12 @@
 
 ## 31　蓝黄分工
 
+<a name="effect-16-028"></a>
+
+**上游参考 · 连续帧**　谁把洗碗工调去擦灶台了　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/cloth.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/cloth.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/cloth-1.jpg" width="224" alt="谁把洗碗工调去擦灶台了 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/cloth.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/cloth-2.jpg" width="224" alt="谁把洗碗工调去擦灶台了 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/cloth.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/cloth-3.jpg" width="224" alt="谁把洗碗工调去擦灶台了 · 3"></a>
+
 ```text
 俯拍中景固定机位，蓝手套只搬运玻璃珠，黄夹子只夹取木片，0-6秒两者交替工作互不触碰，6-8秒分置左右停住。蓝黄边界清晰不串色，道具数量、形状和桌面位置稳定。
 ```
@@ -251,6 +341,12 @@
 整合版 · [上游原词](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/cases/cloth.md) · [参考视频](https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/clips/cloth.mp4)
 
 ## 32　裂卡收尾
+
+<a name="effect-21-000"></a>
+
+**上游参考 · 对照图**　卡面演出 · 同模板的另两版，非测试片截图　[ 打开视频 ↗ ](https://github.com/matashiba-muse/ssr-gacha-prompt-template/blob/4b37c435373bdad647d40cac054e303fe01ad2b1/sample-tran-template-test.mp4)
+
+<a href="https://github.com/matashiba-muse/ssr-gacha-prompt-template/blob/4b37c435373bdad647d40cac054e303fe01ad2b1/sample-tran-template-test.mp4"><img src="https://raw.githubusercontent.com/matashiba-muse/ssr-gacha-prompt-template/4b37c435373bdad647d40cac054e303fe01ad2b1/compare.jpg" width="650" alt="卡面演出 · 同模板的另两版，非测试片截图"></a>
 
 ```text
 中景正面固定机位，成人举起空白纸卡遮住半脸，0-2秒卡面完全停住，2-4秒中央裂成两半向外打开，4-7秒人物眨眼并竖起拇指收尾。裂口边缘、手指数量和背景保持稳定。

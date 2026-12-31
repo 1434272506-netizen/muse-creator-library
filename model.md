@@ -4,6 +4,12 @@
 
 ## 01　咖啡馆同动作换装
 
+<a name="effect-31-000-raw"></a>
+
+**对应效果 · 分镜图**　咖啡馆同动作换装　[ 打开视频 ↗ ](https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/cafe.mp4)
+
+<a href="https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/cafe.mp4"><img src="https://raw.githubusercontent.com/hiloshey-max/muse-fashion/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/cafe-preview.jpg" width="650" alt="咖啡馆同动作换装"></a>
+
 ```text
 请直接用视频生成模型制作一条 8 秒 9:16 写实换装视频，回传原生可播放 MP4，只出一条，静音。严格按附件 MP4 原片逐帧参考，仅改变原片女生身上的穿搭。保留原片同一个成年女生的脸、脸颊轮廓、下颌、眼鼻、神态、齐刘海黑长发、头顶墨镜和耳饰，保持原片身形。保留原片咖啡馆木框落地镜、窗光、吧台、手机、机位、取景、步伐、侧身方向和每个动作的时间。不要换成图片里的脸，也不要出现图片的房间、站姿或开场静帧。
 静态全身图只决定衣服和鞋包。将视频的长袖绒外套、牛仔裤、白鞋和链条包全部换成图片这一套。奶油白无袖短毛绒马甲，肩宽自然，蓬松分段立领接两条前襟，腰部两边同色斜插袋，正中下摆微开露出细棕腰带银扣。手臂必须是燕麦米色贴身针织长袖，清晰针织纹，绝无绒毛袖。下装是深咖色过膝宽褶半裙、棕色堆袜、亮棕粗跟乐福鞋。包为图中黑色双提手、黑边白身手提包，无长链。裙褶随步伐自然摆动，全程同款。
@@ -14,6 +20,12 @@
 
 ## 02　街拍退步与转身
 
+<a name="effect-31-001-raw"></a>
+
+**对应效果 · 分镜图**　街拍转身 · 合图含同系列镜拍　[ 打开视频 ↗ ](https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/street.mp4)
+
+<a href="https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/street.mp4"><img src="https://raw.githubusercontent.com/hiloshey-max/muse-fashion/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/overview.jpg" width="650" alt="街拍转身 · 合图含同系列镜拍"></a>
+
 ```text
 生成一条 15 秒、9 比 16 的写实竖屏静音街拍，单人固定机位一镜到底。附件决定人物与衣服。齐刘海黑长直成年女生，浅灰粉紫碎波纹无袖毛绒马甲、翻领、两枚乳白尖角扣，淡紫贴身长袖，奶油阔腿裤，两根细抽带左长右短，白绒鞋，同纹斜挎包在画面右侧。浅石墙黑框窗，柔和自然光。0–1 秒正面近景，手轻扶包带。1–3.5 秒向后小步走到全身，手自然摆动。3.5–5 秒收手站稳。5–10 秒依次经过侧面、背面和另一侧回到正面，只转一圈。10–15 秒自然走近，停在肩部以上近景。窗框稳定，脚掌落地，抽带与包随步子轻摆，扣子位置稳定。画面无文字、字幕和标志。
 ```
@@ -21,6 +33,12 @@
 [原词](https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/street.txt) · [对应视频](https://raw.githubusercontent.com/hiloshey-max/muse-fashion/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/street.mp4)
 
 ## 03　镜前穿搭细节
+
+<a name="effect-31-002-raw"></a>
+
+**对应效果 · 分镜图**　镜前穿搭 · 合图含同系列街拍　[ 打开视频 ↗ ](https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/mirror.mp4)
+
+<a href="https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/mirror.mp4"><img src="https://raw.githubusercontent.com/hiloshey-max/muse-fashion/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/overview.jpg" width="650" alt="镜前穿搭 · 合图含同系列街拍"></a>
 
 ```text
 生成 8 秒写实竖屏镜前自拍，9 比 16，静音。附件中的同一位成年女生，灰粉紫波纹绒马甲、两枚浅色尖角扣、淡紫针织袖、奶油阔腿裤、两根长短不同的抽带、白绒鞋和同色斜挎包。暖米色墙、射灯、石台面、浅色地砖。手机在画面右侧，另一只手扶包。0–1 秒看屏幕，1–2.6 秒手腕缓缓向下转，拍清领口、扣子、抽带到鞋面。2.6 秒切全身，轻侧后走近，到 4.9 秒手机只遮半边脸。5 秒切至下装，6–8 秒退至全身站稳。镜面左右稳定，衣服和包保持同款，无文字、字幕和标志。
@@ -30,6 +48,12 @@
 
 ## 04　背对镜头臂搭风衣驻足定格
 
+<a name="effect-29-001"></a>
+
+**上游参考 · 首帧**　S01 背身转头首帧　[ 查看大图 ↗ ](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S01N_first.webp)
+
+<a href="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S01N_first.webp"><img src="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S01N_first.webp" width="324" alt="S01 背身转头首帧"></a>
+
 ```text
 图一锁定成年男主骨相、短发与穿搭，图二仅借用正背影站姿构图。竖屏静态写实摄影，午后银杏步道逆光勾出肩头亮边，人物穿藏青针织衫，左臂搭卡其风衣，单肩挎棕皮包，完全背对中景镜头自然驻足，不露正脸，画面纯净无字无水印。
 ```
@@ -37,6 +61,12 @@
 整合版 · [上游原词](https://github.com/Yobert88ace/muse-ootd-prompts/blob/68d41538de8dacf1980b07d8214804555bb89ad6/prompts.md#L5) · [参考首帧](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S01N_first.webp)
 
 ## 05　借光影换原创面孔正面定格
+
+<a name="effect-29-002"></a>
+
+**上游参考 · 首帧**　S02 街道正面首帧　[ 查看大图 ↗ ](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/anchor.webp)
+
+<a href="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/anchor.webp"><img src="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/anchor.webp" width="324" alt="S02 街道正面首帧"></a>
 
 ```text
 生成一张竖幅写实照片。参考原图光线、机位与穿搭造型，人物为原创三十岁成年女性，方圆脸型与真实肌肤纹理。保留墨绿发带、黑长直发、米白高领衫、深棕伞裙与手中陶瓷杯。冬日午后硬逆光木栈道，发顶银亮轮廓光，竖屏正面中近景平视微笑，无美颜无水印。
@@ -46,6 +76,12 @@
 
 ## 06　侧上俯拍台阶坐姿垂眸定格
 
+<a name="effect-29-003"></a>
+
+**上游参考 · 首帧**　S03 蹲坐抬眼首帧　[ 查看大图 ↗ ](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S03R_first.webp)
+
+<a href="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S03R_first.webp"><img src="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S03R_first.webp" width="324" alt="S03 蹲坐抬眼首帧"></a>
+
 ```text
 图一锁定成年女主面容与棕发，图二仅参考侧上方俯拍坐姿构图，禁用图二面孔。竖屏静态街拍，晴日红砖书店门前台阶，发丝带暖金逆光边。女主已穿妥燕麦色短夹克配黑长裤，曲腿坐台阶，双手轻放膝头，睁眼低头垂眸看膝面，无字无水印。
 ```
@@ -53,6 +89,12 @@
 整合版 · [上游原词](https://github.com/Yobert88ace/muse-ootd-prompts/blob/68d41538de8dacf1980b07d8214804555bb89ad6/prompts.md#L21) · [参考首帧](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S03R_first.webp)
 
 ## 07　倚墙侧仰迎光露齿笑定格
+
+<a name="effect-29-004"></a>
+
+**上游参考 · 首帧**　S04 墙边仰望首帧　[ 查看大图 ↗ ](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S04R_first.webp)
+
+<a href="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S04R_first.webp"><img src="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S04R_first.webp" width="324" alt="S04 墙边仰望首帧"></a>
 
 ```text
 图一锁定成年男主面孔与卷发，图二仅借倚墙构图，禁用图二五官。竖屏静态写实摄影，晴日白石墙与木窗旁，阳光勾亮发梢。男主穿浅灰牛仔夹克，肩靠墙面，头肩半身近景且头顶留白，侧仰脸迎光露齿笑，无字无水印。
@@ -62,6 +104,12 @@
 
 ## 08　站姿捧杯垂视杯身静态定格
 
+<a name="effect-29-005"></a>
+
+**上游参考 · 首帧**　S05 持杯侧目首帧　[ 查看大图 ↗ ](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S05R_first.webp)
+
+<a href="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S05R_first.webp"><img src="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S05R_first.webp" width="324" alt="S05 持杯侧目首帧"></a>
+
 ```text
 图一锁定成年女主五官与盘发，图二仅借站姿中近景构图，不用图二脸。竖屏静态长焦街拍，林荫晨光勾出柔和发丝亮边。女主穿焦糖短西装与米色百褶裙，左肩挎帆布包，右手握玻璃杯停在胸前，睁眼低头注视杯身，无水印。
 ```
@@ -69,6 +117,12 @@
 整合版 · [上游原词](https://github.com/Yobert88ace/muse-ootd-prompts/blob/68d41538de8dacf1980b07d8214804555bb89ad6/prompts.md#L37) · [参考首帧](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S05R_first.webp)
 
 ## 09　纵深步道全身背影远景定格
+
+<a name="effect-29-006"></a>
+
+**上游参考 · 首帧**　S06 走远回望首帧　[ 查看大图 ↗ ](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S06N_first.webp)
+
+<a href="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S06N_first.webp"><img src="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S06N_first.webp" width="324" alt="S06 走远回望首帧"></a>
 
 ```text
 图一锁定成年男主身形与穿搭，图二仅借全身远景构图。竖屏静态长焦摄影，梧桐石板路纵深延伸，逆光勾出轮廓光。男主穿深灰夹克与直筒裤，左手提棕皮包，背对镜头迈步定格，头脚完整，人物高度约占画面五成，无水印。
@@ -78,6 +132,12 @@
 
 ## 10　臂搭外套持杯正面全身定格
 
+<a name="effect-29-007"></a>
+
+**上游参考 · 首帧**　S07 拢起外套首帧　[ 查看大图 ↗ ](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S07_first.webp)
+
+<a href="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S07_first.webp"><img src="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S07_first.webp" width="324" alt="S07 拢起外套首帧"></a>
+
 ```text
 图一锁定成年女主面容与长发，图二仅借正面中全景站位，不用图二脸。竖屏静态长焦街拍，阳光斑驳的青砖巷与栏杆，发顶带亮光边。女主单穿米灰毛衣与深蓝长裙，小臂搭浅驼风衣，手拿保温杯平视镜头站立，无美颜无水印。
 ```
@@ -85,6 +145,12 @@
 整合版 · [上游原词](https://github.com/Yobert88ace/muse-ootd-prompts/blob/68d41538de8dacf1980b07d8214804555bb89ad6/prompts.md#L53) · [参考首帧](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S07_first.webp)
 
 ## 11　背对镜头抬手耳畔拨发定格
+
+<a name="effect-29-008"></a>
+
+**上游参考 · 首帧**　S08 背影拨发首帧　[ 查看大图 ↗ ](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S08_first.webp)
+
+<a href="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S08_first.webp"><img src="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S08_first.webp" width="324" alt="S08 背影拨发首帧"></a>
 
 ```text
 图一锁定成年女主发型与衣着，图二仅借背面中景构图。竖屏静态长焦街拍，斜阳树影石墙步道，逆光点亮发丝。女主完全背对镜头不露脸，穿墨绿针织衫与黑长裙，右臂挽米白开衫，左手刚抬至耳畔欲拨长发，无字无水印。
@@ -94,6 +160,12 @@
 
 ## 12　面墙正背影微侧肩驻足定格
 
+<a name="effect-29-009"></a>
+
+**上游参考 · 首帧**　S09 转身收尾首帧　[ 查看大图 ↗ ](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S09N_first.webp)
+
+<a href="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S09N_first.webp"><img src="https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S09N_first.webp" width="324" alt="S09 转身收尾首帧"></a>
+
 ```text
 图一锁定成年男主短发与服装，图二仅借正背影中景构图。竖屏静态长焦街拍，侧逆光照射灰石墙，发顶带清透亮边。男主穿炭灰短大衣与黑高领衫，面朝灰墙贴近站立，正背影不露脸，右肩微侧呈欲转身定格，无字无水印。
 ```
@@ -101,6 +173,12 @@
 整合版 · [上游原词](https://github.com/Yobert88ace/muse-ootd-prompts/blob/68d41538de8dacf1980b07d8214804555bb89ad6/prompts.md#L69) · [参考首帧](https://raw.githubusercontent.com/Yobert88ace/muse-ootd-prompts/68d41538de8dacf1980b07d8214804555bb89ad6/S09N_first.webp)
 
 ## 13　书店同动作换装转身站定
+
+<a name="effect-31-000"></a>
+
+**上游参考 · 分镜图**　咖啡馆同动作换装　[ 打开视频 ↗ ](https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/cafe.mp4)
+
+<a href="https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/cafe.mp4"><img src="https://raw.githubusercontent.com/hiloshey-max/muse-fashion/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/cafe-preview.jpg" width="650" alt="咖啡馆同动作换装"></a>
 
 ```text
 六秒竖屏写实换装视频，固定平视全身机位，书店暖光漫射。逐帧锁定参考片成年女主动作，仅换穿藏青西装裙、灰长袜与黑皮鞋：前三秒侧身理裙摆，第四秒轻转身，第五秒回正面收步提包浅笑。一镜到底静音，裙摆稳定无闪烁无水印。
@@ -110,6 +188,12 @@
 
 ## 14　廊下向后退步至全身穿搭
 
+<a name="effect-31-001"></a>
+
+**上游参考 · 分镜图**　街拍转身 · 合图含同系列镜拍　[ 打开视频 ↗ ](https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/street.mp4)
+
+<a href="https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/street.mp4"><img src="https://raw.githubusercontent.com/hiloshey-max/muse-fashion/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/overview.jpg" width="650" alt="街拍转身 · 合图含同系列镜拍"></a>
+
 ```text
 十二秒竖屏写实视频，固定机位平视一镜到底。清晨柔光红砖长廊，成年男性穿亚麻夹克配长裤与斜挎包。前三秒中景站立，第 4 至 9 秒匀速后退至全身景别，末三秒站稳。廊柱稳定，脚底贴地不滑步，包带随步伐轻摆，衣扣位置恒定无字幕。
 ```
@@ -117,6 +201,12 @@
 整合版 · [上游原词](https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/street.txt) · [参考视频](https://raw.githubusercontent.com/hiloshey-max/muse-fashion/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/street.mp4)
 
 ## 15　对镜下摇扫拍衣饰再退全身
+
+<a name="effect-31-002"></a>
+
+**上游参考 · 分镜图**　镜前穿搭 · 合图含同系列街拍　[ 打开视频 ↗ ](https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/mirror.mp4)
+
+<a href="https://github.com/hiloshey-max/muse-fashion/blob/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/mirror.mp4"><img src="https://raw.githubusercontent.com/hiloshey-max/muse-fashion/b203fb8c7bcf36cab22841a31f0aace03f39e95c/examples/overview.jpg" width="650" alt="镜前穿搭 · 合图含同系列街拍"></a>
 
 ```text
 十秒竖屏对镜自拍视频，手持机位一镜到底。暖光玄关镜前，成年女性穿墨绿花呢外套配金属扣、米白长裙与皮鞋。前两秒近景平视，第三至六秒手腕下倾扫拍领口金属扣至鞋面，末四秒后退至全景站稳。镜框笔直稳定，衣鞋款式恒定无文字。
@@ -126,6 +216,12 @@
 
 ## 16　暮色闪光灯锁脸歪头抬眼
 
+<a name="effect-01-022"></a>
+
+**上游参考 · 视频封面**　蓝调时刻·闪光灯人像　[ 打开视频 ↗ ](https://video.twimg.com/amplify_video/2116335702011211776/vid/avc1/1152x768/WFg2gPwGAqqmkVDN.mp4?tag=29)
+
+<a href="https://video.twimg.com/amplify_video/2116335702011211776/vid/avc1/1152x768/WFg2gPwGAqqmkVDN.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2116335702011211776/img/wIwoBOYsEg8zZwbT.jpg" width="420" alt="蓝调时刻·闪光灯人像"></a>
+
 ```text
 八秒横屏写实视频，固定平视近景。傍晚天台冷蓝天光配正面闪光灯补光，成年男性锁定参考图五官与短发，穿藏青夹克。前两秒看侧方，第三至五秒合唇向左轻歪头抬眼直视镜头，末三秒凝视。骨相与衣领恒定，无频闪无水印。
 ```
@@ -133,6 +229,12 @@
 整合版 · [上游原词](https://github.com/apimodels/muse-video-prompts/blob/50529619391dc575fecd7ea5e4263ee179c703dc/prompts/multi-shot-reference/MV023.md) · [参考视频](https://video.twimg.com/amplify_video/2116335702011211776/vid/avc1/1152x768/WFg2gPwGAqqmkVDN.mp4?tag=29)
 
 ## 17　单臂广角手持微晃自拍人像
+
+<a name="effect-01-074"></a>
+
+**上游参考 · 视频封面**　手机自拍通用模板　[ 打开视频 ↗ ](https://video.twimg.com/amplify_video/2106017528271245312/vid/avc1/768x1152/OE0VbH9ULvWnLQXi.mp4?tag=29)
+
+<a href="https://video.twimg.com/amplify_video/2106017528271245312/vid/avc1/768x1152/OE0VbH9ULvWnLQXi.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2106017528271245312/img/CUt23uA21jwNmkFb.jpg" width="420" alt="手机自拍通用模板"></a>
 
 ```text
 六秒竖屏写实视频，一臂距离前置广角近景，带轻微手持微晃。午后窗边自然柔光，书架背景虚化，成年女性穿灰针织衫保留真实肤质。前两秒微调角度伴随一次轻微对焦呼吸，后四秒焦点锁实微笑点头。透视自然，无磨皮无水印。
@@ -142,6 +244,12 @@
 
 ## 18　展厅近景人像轻拨额前碎发
 
+<a name="effect-01-112"></a>
+
+**上游参考 · 视频封面**　车展活动现场时尚人像　[ 打开视频 ↗ ](https://video.twimg.com/amplify_video/2105645218175557632/vid/avc1/720x1280/SoNR2QeeNHojNKIu.mp4?tag=29)
+
+<a href="https://video.twimg.com/amplify_video/2105645218175557632/vid/avc1/720x1280/SoNR2QeeNHojNKIu.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2105645218175557632/img/vTa-8qxPEWbJR06k.jpg" width="420" alt="车展活动现场时尚人像"></a>
+
 ```text
 十二秒竖屏写实视频，固定机位浅景深近景。美术馆柔和顶光，背景虚化，成年男性穿黑色高领衫，保留自然肤质与根根发丝。前四秒平视镜头，第五至八秒抬右手轻拨额前碎发，末四秒手落下微露笑意。五指结构准确，脸部稳定无磨皮无频闪。
 ```
@@ -149,6 +257,12 @@
 整合版 · [上游原词](https://github.com/apimodels/muse-video-prompts/blob/50529619391dc575fecd7ea5e4263ee179c703dc/prompts/fashion-portrait/MV113.md) · [参考视频](https://video.twimg.com/amplify_video/2105645218175557632/vid/avc1/720x1280/SoNR2QeeNHojNKIu.mp4?tag=29)
 
 ## 19　影棚机位下移仰拍转身扶胯
+
+<a name="effect-01-114"></a>
+
+**上游参考 · 视频封面**　珊瑚橙模特·影棚人像　[ 打开视频 ↗ ](https://video.twimg.com/amplify_video/2106019907884429312/vid/avc1/720x1280/-xzBC7tG2BbL_8kG.mp4?tag=29)
+
+<a href="https://video.twimg.com/amplify_video/2106019907884429312/vid/avc1/720x1280/-xzBC7tG2BbL_8kG.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2106019907884429312/img/qFU1xZmIFLBKpRNs.jpg" width="420" alt="珊瑚橙模特·影棚人像"></a>
 
 ```text
 八秒竖屏影棚写实视频，镜头缓慢后退并降低机位一镜到底。浅灰背景柔光均匀，成年短发女性穿姜黄西装与深蓝阔腿裤。前三秒平视中景站立，第四至六秒机位平稳降至低角度全身，她同步微转身单手扶胯，末两秒定格。衣型稳定，头身比自然无水印。
@@ -158,6 +272,12 @@
 
 ## 20　夜街镜头后拉显露全身穿搭
 
+<a name="effect-01-123"></a>
+
+**上游参考 · 视频封面**　夜街人像·贴近抓拍　[ 打开视频 ↗ ](https://video.twimg.com/amplify_video/2117457049038852096/vid/avc1/720x1280/t5LZX40920L9XOYD.mp4?tag=29)
+
+<a href="https://video.twimg.com/amplify_video/2117457049038852096/vid/avc1/720x1280/t5LZX40920L9XOYD.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2117457049038852096/img/bgrtq0nr7H0s3-2r.jpg" width="420" alt="夜街人像·贴近抓拍"></a>
+
 ```text
 十二秒竖屏夜景写实视频，稳定器平视缓慢后拉。夜晚街角暖黄路灯照明，成年男性穿米白风衣配灰围巾站立。前四秒近景微侧头看镜头，第五至十秒镜头匀速后退，显露全身风衣与地面平行标线，末两秒停稳。面容与衣饰恒定，无闪烁无水印。
 ```
@@ -165,6 +285,12 @@
 整合版 · [上游原词](https://github.com/apimodels/muse-video-prompts/blob/50529619391dc575fecd7ea5e4263ee179c703dc/prompts/fashion-portrait/MV124.md) · [参考视频](https://video.twimg.com/amplify_video/2117457049038852096/vid/avc1/720x1280/t5LZX40920L9XOYD.mp4?tag=29)
 
 ## 21　一镜穿梭茶园定格冰镇茶瓶
+
+<a name="effect-06-015"></a>
+
+**上游参考 · 视频封面**　气泡水单图广告　[ 打开视频 ↗ ](https://raw.githubusercontent.com/meta-models/meta-model-cookbook/main/09_muse_image_video/03_single_image_product_ad/assets/brightwater_ad.mp4)
+
+<a href="https://raw.githubusercontent.com/meta-models/meta-model-cookbook/main/09_muse_image_video/03_single_image_product_ad/assets/brightwater_ad.mp4"><img src="https://raw.githubusercontent.com/freebeatfit/awesome-muse-video-2-prompts/79964714522514837f807159050a3ca8a54192cb/previews/meta-brightwater-ad.jpg" width="420" alt="气泡水单图广告"></a>
 
 ```text
 特写转中景再推特写，清晨高山阳光穿透薄雾。以图一为首帧、图二锁定无字磨砂茶瓶外观：前四秒茶瓶立于茶园的石台上，五至十秒沿茶垄溪流高速穿梭激起水花，末五秒落入木桌碎冰凝结水珠。高速跟拍一镜到底无剪切，保持瓶身比例且背景禁止出现文字。
@@ -174,6 +300,12 @@
 
 ## 22　慢推全身拍秋风吹动亚麻衫
 
+<a name="effect-06-018"></a>
+
+**上游参考 · 视频封面**　海风里的丝绸裙　[ 打开视频 ↗ ](https://v3b.fal.media/files/b/0ab694dc/UdSocdXaEk8criOF_Zj3J_yBFW4QBV.mp4)
+
+<a href="https://v3b.fal.media/files/b/0ab694dc/UdSocdXaEk8criOF_Zj3J_yBFW4QBV.mp4"><img src="https://raw.githubusercontent.com/freebeatfit/awesome-muse-video-2-prompts/79964714522514837f807159050a3ca8a54192cb/previews/fal-coastal-silk.jpg" width="420" alt="海风里的丝绸裙"></a>
+
 ```text
 全身景，午后湖畔柔和侧逆自然光。成年女子身穿青瓷色亚麻长衫静立木栈道：前两秒衣摆垂落，三至六秒湖风渐起吹动下摆与袖口泛起褶皱波纹，末两秒她轻抬下颌远眺。正面平视机位缓慢匀速前推并始终框住全身，常速无切镜，禁止慢动作与面料穿模。
 ```
@@ -181,6 +313,12 @@
 整合版 · [上游原词](https://github.com/freebeatfit/awesome-muse-video-2-prompts/blob/79964714522514837f807159050a3ca8a54192cb/data/prompts.json#L335) · [参考视频](https://v3b.fal.media/files/b/0ab694dc/UdSocdXaEk8criOF_Zj3J_yBFW4QBV.mp4)
 
 ## 23　陶瓷香氛遮挡硬切转场
+
+<a name="effect-10-077"></a>
+
+**上游参考 · 动态预览**　三种场景中的香水广告　[ 打开视频 ↗ ](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134105977272279115-video.mp4)
+
+<a href="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134105977272279115-video.mp4"><img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134105977272279115-preview.webp" width="420" alt="三种场景中的香水广告"></a>
 
 ```text
 特写起幅，柔和侧逆光照亮哑光白瓷香氛瓶与成年女性侧脸。生成 8 秒横屏视频。0至3秒，机位微推，细密金沙从左向右涌起形成帷幕。沙幕完全遮蔽镜头的瞬间硬切至沙漠高地远景，模特已换穿米白亚麻长裙，禁止服装缓慢融化变形，画面稳定无闪烁。
@@ -190,6 +328,12 @@
 
 ## 24　江风吹拂转头回眸手持自拍
 
+<a name="effect-10-137"></a>
+
+**上游参考 · 动态预览**　夕阳车窗回眸　[ 打开视频 ↗ ](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mzixioxio155612-420673.mp4)
+
+<a href="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mzixioxio155612-420673.mp4"><img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mzixioxio155612-420673.webp" width="420" alt="夕阳车窗回眸"></a>
+
 ```text
 横屏八秒手持自拍近景，清晨甲板柔和侧逆晨光。成年短发女子起初侧颜望向波光江面，江风轻拂发丝，第四秒缓缓转头直视镜头，第七秒嘴角自然上扬浮现浅笑。前置臂展固定机位带轻微呼吸晃动，严禁切镜配乐，保持面部特征与发丝物理动态连贯真实。
 ```
@@ -197,6 +341,12 @@
 整合版 · [上游原词](https://github.com/mofa-si/awesome-muse-video-2-videos/blob/eeebd54a2adc916d9917c69928726f57346d653b/data/collection.json#L2798) · [参考视频](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mzixioxio155612-420673.mp4)
 
 ## 25　固定机位走廊穿搭迈步转身
+
+<a name="effect-10-156"></a>
+
+**上游参考 · 动态预览**　固定机位展示穿搭　[ 打开视频 ↗ ](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-093230.mp4)
+
+<a href="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-093230.mp4"><img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/chrisonss-093230.webp" width="420" alt="固定机位展示穿搭"></a>
 
 ```text
 竖屏十秒一镜到底，三脚架固定平视全景，水泥长廊漫射天光。成年女子穿米白亚麻西装阔腿裤从远处匀速走近，第六秒在景深中段停步叉腰展示垂坠裤型，第八秒侧身回望。无跳切无慢动作无花字，确保步伐落地稳健、面料摆动符合物理规律且比例恒定。
@@ -206,6 +356,12 @@
 
 ## 26　影棚闪光卡点切换皮包细节
 
+<a name="effect-11-010"></a>
+
+**上游参考 · 视频封面**　影棚造型四镜　[ 打开视频 ↗ ](https://img.muse2video.ai/s_284i31521w2h3f/feed-07-fashion-three-views.ce911b6cbe.mp4)
+
+<a href="https://img.muse2video.ai/s_284i31521w2h3f/feed-07-fashion-three-views.ce911b6cbe.mp4"><img src="https://raw.githubusercontent.com/Muse2Video/awesome-muse-video-2/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/images/studio-lookbook.jpg" width="420" alt="影棚造型四镜"></a>
+
 ```text
 横屏九秒影棚卡点视频。首镜头圆形硬光勾勒成年模特斜挎棕色皮包剪影。第三秒闪光硬切特写黄铜锁扣与缝线。第六秒硬切柔光全景展示纯灰背景全身背携造型。三段皆用固定平视机位，无推拉无字幕，保持皮包版型、皮纹与色泽严格一致。
 ```
@@ -213,6 +369,12 @@
 整合版 · [上游原词](https://github.com/Muse2Video/awesome-muse-video-2/blob/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/data/prompts.json#L119) · [参考视频](https://img.muse2video.ai/s_284i31521w2h3f/feed-07-fashion-three-views.ce911b6cbe.mp4)
 
 ## 27　逗猫切加湿器起雾回全景
+
+<a name="effect-11-011"></a>
+
+**上游参考 · 视频封面**　客厅中的净化器　[ 打开视频 ↗ ](https://img.muse2video.ai/s_284i31521w2h3f/feed-06-air-purifier-sunbeam-dust.49842fde1a.mp4)
+
+<a href="https://img.muse2video.ai/s_284i31521w2h3f/feed-06-air-purifier-sunbeam-dust.49842fde1a.mp4"><img src="https://raw.githubusercontent.com/Muse2Video/awesome-muse-video-2/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/images/air-purifier.jpg" width="420" alt="客厅中的净化器"></a>
 
 ```text
 横屏十二秒视频，暖调台灯侧光。固定机位先拍中全景，两位三十岁成年男女在书房地毯逗橘猫。第四秒硬切桌面近景，哑光白加湿器亮起柔光并喷出细雾。第八秒切回原全景，橘猫卧定，两人靠椅翻书，雾化轻响融入底噪，画面稳定无字幕无变形。
@@ -222,6 +384,12 @@
 
 ## 28　小夹止漏
 
+<a name="effect-16-002"></a>
+
+**上游参考 · 动态预览**　别叫舰队，带钥匙了吗　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/nut.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/nut.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/previews/nut.gif" width="324" alt="别叫舰队，带钥匙了吗"></a>
+
 ```text
 特写，正面机位对准成人手中的木质小夹子，0-2秒在透明演示管上试夹，2-3秒夹子开合填满画面藏切，3-6秒拉开成中景，滴水暂停，人物松气。夹子形状、手指数量和背景位置保持稳定。
 ```
@@ -229,6 +397,12 @@
 整合版 · [上游原词](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/cases/nut.md) · [参考视频](https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/clips/nut.mp4)
 
 ## 29　手握亚麻布擦净玻璃瓶水珠
+
+<a name="effect-16-017"></a>
+
+**上游参考 · 连续帧**　杯子漏水了？　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/tea.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/tea.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/tea-1.jpg" width="224" alt="杯子漏水了？ · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/tea.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/tea-2.jpg" width="224" alt="杯子漏水了？ · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/tea.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/tea-3.jpg" width="224" alt="杯子漏水了？ · 3"></a>
 
 ```text
 竖屏视频六秒，近景特写。深木台面暖侧光打亮玻璃质感。起始画面中两瓶都保持静止，第一秒成年男性右手持深灰亚麻布入画，第二至四秒自上而下擦除右瓶外壁水珠，末两秒手干净出画留素面双瓶静置。平视固定机位，瓶身不位移变形，无商标字幕黑边。

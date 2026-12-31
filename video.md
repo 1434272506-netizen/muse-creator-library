@@ -28,6 +28,12 @@
 
 ## 04　胶片手持跟拍穿行老城广场
 
+<a name="effect-06-001"></a>
+
+**上游参考 · 视频封面**　巴黎街头的胶片跟拍　[ 打开视频 ↗ ](https://research.meta.ai/media/visual-check-k8r4/t-paris/v1)
+
+<a href="https://research.meta.ai/media/visual-check-k8r4/t-paris/v1"><img src="https://raw.githubusercontent.com/freebeatfit/awesome-muse-video-2-prompts/79964714522514837f807159050a3ca8a54192cb/previews/meta-paris-16mm.jpg" width="420" alt="巴黎街头的胶片跟拍"></a>
+
 ```text
 十二秒横屏胶片纪实视频，带自然颗粒感，手持跟拍一镜到底。秋日柔光海滨广场，成年素颜男性穿灰夹克行走。前四秒近景侧跟拍面部，后八秒退至中景跟随穿过广场，周围行人交错且海鸥起飞。主体不穿模，影调统一无水印。
 ```
@@ -35,6 +41,12 @@
 整合版 · [上游原词](https://github.com/freebeatfit/awesome-muse-video-2-prompts/blob/79964714522514837f807159050a3ca8a54192cb/data/prompts.json#L29) · [参考视频](https://research.meta.ai/media/visual-check-k8r4/t-paris/v1)
 
 ## 05　飞鸟横穿触发角色侧身回眸
+
+<a name="effect-10-094"></a>
+
+**上游参考 · 动态预览**　海边悬崖的夏日动画　[ 打开视频 ↗ ](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134291294155378793-video.mp4)
+
+<a href="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134291294155378793-video.mp4"><img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134291294155378793-preview.webp" width="420" alt="海边悬崖的夏日动画"></a>
 
 ```text
 中近景，秋日山谷清透斜阳。参考图锁定手绘动画风及成年男旅人黑短发、圆眼镜与墨绿风衣：前两秒凭栏远眺，三至五秒山雀横穿前景，他微怔侧肩避让，末三秒回眸微笑。平视机位稳拍，禁止镜头旋转、画面变形与字幕水印。
@@ -44,6 +56,12 @@
 
 ## 06　水乡古镇跟拍衔接航拍拉升
 
+<a name="effect-10-175"></a>
+
+**上游参考 · 动态预览**　京都旅行组镜　[ 打开视频 ↗ ](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mrdascreates-064382.mp4)
+
+<a href="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mrdascreates-064382.mp4"><img src="https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mrdascreates-064382.webp" width="420" alt="京都旅行组镜"></a>
+
 ```text
 横屏十六秒纪实短片，破晓柔和自然晨光。首镜头中景低机位跟拍成年行者走过薄雾石桥。第五秒硬切平视推进穿过亮着暖灯的青石窄巷。第十秒硬切高空航拍大远景从白墙黛瓦缓速拉升俯瞰河网。建筑风貌一致，运镜平滑无畸变。
 ```
@@ -51,6 +69,12 @@
 整合版 · [上游原词](https://github.com/mofa-si/awesome-muse-video-2-videos/blob/eeebd54a2adc916d9917c69928726f57346d653b/data/collection.json#L3520) · [参考视频](https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/mrdascreates-064382.mp4)
 
 ## 07　玻璃杯温水冲泡干花慢舒展
+
+<a name="effect-11-000"></a>
+
+**上游参考 · 视频封面**　茶花与晨光　[ 打开视频 ↗ ](https://img.muse2video.ai/s_284i31521w2h3f/feed-08-tea-flower-teapot.85d4206a5c.mp4)
+
+<a href="https://img.muse2video.ai/s_284i31521w2h3f/feed-08-tea-flower-teapot.85d4206a5c.mp4"><img src="https://raw.githubusercontent.com/Muse2Video/awesome-muse-video-2/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/images/blooming-tea.jpg" width="420" alt="茶花与晨光"></a>
 
 ```text
 横屏六秒微距特写，清晨侧逆阳光穿透透明玻璃杯。温水浸润杯底干桂花，前两秒细密气泡轻柔上浮，第三至六秒金黄花瓣吸水缓缓舒展漂浮，水波折射柔和光斑。三脚架锁死平视机位，无切镜无抖动，保持杯壁通透质感与花瓣舒展轨迹自然连贯。
@@ -60,6 +84,12 @@
 
 ## 08　雨中停步蹲身为小车挡雨
 
+<a name="effect-11-002"></a>
+
+**上游参考 · 视频封面**　为机器人挡雨　[ 打开视频 ↗ ](https://img.muse2video.ai/s_284i31521w2h3f/feed-19-rainy-street-little-robot.c763dec0b5.mp4)
+
+<a href="https://img.muse2video.ai/s_284i31521w2h3f/feed-19-rainy-street-little-robot.c763dec0b5.mp4"><img src="https://raw.githubusercontent.com/Muse2Video/awesome-muse-video-2/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/images/robot-in-the-rain.jpg" width="420" alt="为机器人挡雨"></a>
+
 ```text
 横屏六秒中景，阴雨黄昏漫射光映照湿润栈道。成年女子穿深绿风衣快步前行，橘色微型履带车紧随脚边。第三秒她停步蹲下，双手举棕色皮包悬于小车上方挡雨。低机位侧面平滑跟拍至停稳，无跳切，保持雨滴落向与车壳反光稳定连贯。
 ```
@@ -67,6 +97,12 @@
 整合版 · [上游原词](https://github.com/Muse2Video/awesome-muse-video-2/blob/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/data/prompts.json#L31) · [参考视频](https://img.muse2video.ai/s_284i31521w2h3f/feed-19-rainy-street-little-robot.c763dec0b5.mp4)
 
 ## 09　侧面同速跟拍雾中提灯慢行
+
+<a name="effect-11-003"></a>
+
+**上游参考 · 视频封面**　雪中红伞　[ 打开视频 ↗ ](https://img.muse2video.ai/s_284i31521w2h3f/feed-09-snowy-walk-red-umbrella.dc702e882b.mp4)
+
+<a href="https://img.muse2video.ai/s_284i31521w2h3f/feed-09-snowy-walk-red-umbrella.dc702e882b.mp4"><img src="https://raw.githubusercontent.com/Muse2Video/awesome-muse-video-2/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/images/red-umbrella.jpg" width="420" alt="雪中红伞"></a>
 
 ```text
 横屏七秒中全景，清晨灰白浓雾漫射冷光。成年男子穿炭灰长外套，手提暖黄马灯沿碎石堤岸匀速行走，雾气随步伐轻流，第六秒缓步驻足。滑轨机位保持侧面等距同速横移，无变焦无切镜，确保步幅节奏、马灯光晕与衣摆垂感稳定连贯。
@@ -76,6 +112,12 @@
 
 ## 10　夜间露台挥手招停悬浮飞舱
 
+<a name="effect-11-005"></a>
+
+**上游参考 · 视频封面**　屋顶飞行出租车　[ 打开视频 ↗ ](https://img.muse2video.ai/s_284i31521w2h3f/feed-17-rooftop-flying-taxi.1a88d7e1bc.mp4)
+
+<a href="https://img.muse2video.ai/s_284i31521w2h3f/feed-17-rooftop-flying-taxi.1a88d7e1bc.mp4"><img src="https://raw.githubusercontent.com/Muse2Video/awesome-muse-video-2/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/images/rooftop-flying-taxi.jpg" width="420" alt="屋顶飞行出租车"></a>
+
 ```text
 横屏七秒双镜头，冷蓝夜景霓虹光。首镜头中景固定机位，成年男子穿黑夹克在夜风露台举发光手环挥手。第三秒硬切广角全景，银白悬浮舱喷着蓝光平稳停靠并滑开舱门，机械领航员点头致意。无字幕，保持衣摆风向与舱体金属反光一致。
 ```
@@ -83,6 +125,12 @@
 整合版 · [上游原词](https://github.com/Muse2Video/awesome-muse-video-2/blob/d23a3a98bdd3a6fa498797b68355eb7a54e3aac5/data/prompts.json#L64) · [参考视频](https://img.muse2video.ai/s_284i31521w2h3f/feed-17-rooftop-flying-taxi.1a88d7e1bc.mp4)
 
 ## 11　双人反跳急拉远景绷直麻绳
+
+<a name="effect-16-000"></a>
+
+**上游参考 · 动态预览**　剪线人和织风师　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/silk.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/silk.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/previews/silk.gif" width="324" alt="剪线人和织风师"></a>
 
 ```text
 竖屏八秒视频，晨雾冷调逆光。起幅中近景拍两位成年武者对掌发力。第三至六秒镜头急速后拉至侧面全身远景，二人借力反跳分开，腕间白麻绳瞬间绷直，脚踏青石激起碎叶飞溅。末两秒稳住下盘收势，动作连续稳定无残影无黑边。
@@ -92,6 +140,12 @@
 
 ## 12　花艺师双腕分开按节拍点指
 
+<a name="effect-16-001"></a>
+
+**上游参考 · 动态预览**　节拍邮局　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/hands.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/hands.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/previews/hands.gif" width="324" alt="节拍邮局"></a>
+
 ```text
 竖屏十二秒视频，清晨窗边柔光，固定平视中近景。二十九岁成年女花艺师戴墨绿发带穿亚麻围裙，前五秒胸前轻拍接指响。第六至九秒向斜上点四拍且双腕始终分开。末三秒停手微笑，仅留拍手声，手指稳定清晰无畸变无字幕。
 ```
@@ -99,6 +153,12 @@
 整合版 · [上游原词](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/cases/hands.md) · [参考视频](https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/clips/hands.mp4)
 
 ## 13　耳点踏步
+
+<a name="effect-16-003"></a>
+
+**上游参考 · 连续帧**　电梯门一开　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/dance.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/dance.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/dance-1.jpg" width="224" alt="电梯门一开 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/dance.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/dance-3.jpg" width="224" alt="电梯门一开 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/dance.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/dance-4.jpg" width="224" alt="电梯门一开 · 3"></a>
 
 ```text
 近景侧面机位，成人指尖在耳边轻点两下，0-2秒听见节拍后微笑，2秒硬切全身低机位，2-6秒双脚交替踏步精准踩点，衣摆随动。面孔、鞋型、步幅和地面标记全程稳定不变。
@@ -108,6 +168,12 @@
 
 ## 14　刷痕风雨
 
+<a name="effect-16-008"></a>
+
+**上游参考 · 连续帧**　一笔风，一笔雨　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/ink.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/ink.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/ink-1.jpg" width="224" alt="一笔风，一笔雨 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/ink.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/ink-2.jpg" width="224" alt="一笔风，一笔雨 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/ink.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/ink-3.jpg" width="224" alt="一笔风，一笔雨 · 3"></a>
+
 ```text
 近景俯拍固定机位，成人握宽刷横扫雾面玻璃，0-3秒刷痕带起纸屑横飞如风，3-6秒改竖直下刷，水滴沿刷痕密集落下如雨。刷毛不穿模，玻璃边框和手部结构稳定。
 ```
@@ -115,6 +181,12 @@
 整合版 · [上游原词](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/cases/ink.md) · [参考视频](https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/clips/ink.mp4)
 
 ## 15　跟拍炭笔松鼠跨砖缝溅炭粉
+
+<a name="effect-16-009"></a>
+
+**上游参考 · 连续帧**　粉笔鸟的第一次飞行　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/sketch.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/sketch.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/sketch-1.jpg" width="224" alt="粉笔鸟的第一次飞行 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/sketch.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/sketch-3.jpg" width="224" alt="粉笔鸟的第一次飞行 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/sketch.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/sketch-4.jpg" width="224" alt="粉笔鸟的第一次飞行 · 3"></a>
 
 ```text
 竖屏八秒单镜头视频，清晨斜阳树影，微距贴面向左缓跟。粗糙红砖面上有一只炭笔线条小松鼠，前两秒轻晃尾巴蓄力。第三至六秒跃过深砖缝落上相邻砖块，震起几粒细小黑炭粉。末两秒收腿蹲稳，仅留炭笔沙沙声，砖纹清晰稳定无闪烁无字幕。
@@ -124,6 +196,12 @@
 
 ## 16　机甲双掌架住野牛正面冲撞
 
+<a name="effect-16-013"></a>
+
+**上游参考 · 连续帧**　港口铁拳　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/robot.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/robot.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/robot-1.jpg" width="224" alt="港口铁拳 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/robot.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/robot-2.jpg" width="224" alt="港口铁拳 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/robot.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/robot-3.jpg" width="224" alt="港口铁拳 · 3"></a>
+
 ```text
 横屏视频八秒，全景。黄昏峡谷侧逆硬光映出扬尘。前两秒青铜重机甲沉身张开双掌，第三至六秒岩甲野牛低头猛撞入掌心，机甲犁地后滑半步稳稳架住，末两秒角力定势留在场内。低机位固定，接触面不穿模变形，无字幕水印黑边。
 ```
@@ -131,6 +209,12 @@
 整合版 · [上游原词](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/cases/robot.md) · [参考视频](https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/clips/robot.mp4)
 
 ## 17　贴地后拉交代双人持械对峙
+
+<a name="effect-16-014"></a>
+
+**上游参考 · 连续帧**　磁砂对阵旋风　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/magnet.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/magnet.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/magnet-1.jpg" width="224" alt="磁砂对阵旋风 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/magnet.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/magnet-2.jpg" width="224" alt="磁砂对阵旋风 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/magnet.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/magnet-3.jpg" width="224" alt="磁砂对阵旋风 · 3"></a>
 
 ```text
 横屏视频八秒，中近景拉至全景。晨雾雪地漫射冷光勾出轮廓。起幅带动态，前两秒右侧成年女武者踏步横举木枪，第三至六秒机位贴近石地匀速后拉，带出左侧成年男武者沉肩立盾，末两秒双方定势对峙。贴地直线后退不晃动，无字幕黑边。
@@ -140,6 +224,12 @@
 
 ## 18　茶盖凝水滴落映衬虚化暖汤
 
+<a name="effect-16-018"></a>
+
+**上游参考 · 连续帧**　锅盖下雨　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/rain.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/rain.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/rain-1.jpg" width="224" alt="锅盖下雨 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/rain.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/rain-2.jpg" width="224" alt="锅盖下雨 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/rain.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/rain-3.jpg" width="224" alt="锅盖下雨 · 3"></a>
+
 ```text
 横屏视频六秒，微距特写。室内暖黄逆光穿透蒸汽，前景玻璃茶盖清晰，下方沸腾红茶柔和虚化。起幅带动态，前两秒盖壁冷凝水向边缘汇聚，第三至四秒水珠坠入虚化暖光，末两秒余滴轻颤收势。浅景深固定机位，焦点锁死盖沿，无字幕黑边。
 ```
@@ -147,6 +237,12 @@
 整合版 · [上游原词](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/cases/rain.md) · [参考视频](https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/clips/rain.mp4)
 
 ## 19　星环反应
+
+<a name="effect-16-027"></a>
+
+**上游参考 · 连续帧**　借书卡上写的是单程票　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/book.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/book.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/book-1.jpg" width="224" alt="借书卡上写的是单程票 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/book.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/book-2.jpg" width="224" alt="借书卡上写的是单程票 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/book.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/book-3.jpg" width="224" alt="借书卡上写的是单程票 · 3"></a>
 
 ```text
 中近景侧面固定机位，成人翻开无字图册，0-3秒纸页上方升起细小光点并连成星环，3-5秒星环缓转，5-7秒停在读者睁眼微笑反应。书页不增减，面孔和星环形状稳定。
@@ -156,6 +252,12 @@
 
 ## 20　勺中星河
 
+<a name="effect-16-029"></a>
+
+**上游参考 · 连续帧**　银河被谁煮了　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/sesame.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/sesame.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/sesame-1.jpg" width="224" alt="银河被谁煮了 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/sesame.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/sesame-2.jpg" width="224" alt="银河被谁煮了 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/sesame.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/sesame-3.jpg" width="224" alt="银河被谁煮了 · 3"></a>
+
 ```text
 特写俯拍固定机位，成人舀起一勺深色芝麻糊，0-3秒勺面反光扩散成旋转星河，3-5秒星河收回勺中，5-7秒切到空碗悬停半拍后轻轻落桌。碗勺形状、星点密度和手部稳定。
 ```
@@ -163,6 +265,12 @@
 整合版 · [上游原词](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/cases/sesame.md) · [参考视频](https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/clips/sesame.mp4)
 
 ## 21　异响部件
+
+<a name="effect-16-032"></a>
+
+**上游参考 · 连续帧**　这辆车的前任是谁　[ 打开视频 ↗ ](https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/car.mp4)
+
+<a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/car.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/car-1.jpg" width="224" alt="这辆车的前任是谁 · 1"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/car.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/car-2.jpg" width="224" alt="这辆车的前任是谁 · 2"></a> <a href="https://github.com/Yeadon8888/awesome-muse-video/blob/8821da652cf3771742c35fa587672cf9314df6c7/clips/car.mp4"><img src="https://raw.githubusercontent.com/Yeadon8888/awesome-muse-video/8821da652cf3771742c35fa587672cf9314df6c7/assets/car-3.jpg" width="224" alt="这辆车的前任是谁 · 3"></a>
 
 ```text
 中景车内后排机位，车辆停在车库，两名成人听见异响同时转头，0-3秒表情由疑惑变警觉，3秒切仪表台下方风扇特写，3-6秒叶片卡住一颗纸团后恢复转动。人物位置、车内光线和部件形状稳定。
